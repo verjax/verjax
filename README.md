@@ -14,6 +14,11 @@ I work where security, data and AI meet: governance and compliance (NIS2, ISO 27
 ### Featured work
 
 - **[CESS](https://github.com/verjax/cess):** my MSc thesis framework. It tracks attacker state over time with a Kalman filter and correlates threat intelligence with indicators of attack through a knowledge graph, to detect emerging threats early. Evaluated on DAPT2020, Linux-APT 2024 and AIT-LDS v2.1.
+- **[AFRETIP](https://github.com/verjax/afretip):** automated first-response threat intelligence pipeline. Processes Wazuh EDR logs in real time, extracts IOCs, flags novel threats and generates defensive rules automatically.
+- **[Malicious PDF Classifier](https://github.com/verjax/Malicious-PDF-Classifier-ML):** machine learning pipeline for detecting malicious email attachments, with feature engineering, SHAP explainability and a deployable model.
+- **[Mobile Security CTFs](https://github.com/verjax/mobile-security):** Android CTF write-ups covering reverse engineering, Parcelable exploitation, content providers and insecure data exposure, each with root cause and mitigation.
+- **[NAS: Next.js Attack Surface](https://github.com/verjax/attack-surface):** Go CLI (team project) that maps the attack surface of a Next.js app through dangerous-code and dependency scanning.
+- **[VIAC](https://github.com/verjax/viac):** Go CLI that discovers and visualises Docker Compose and cloud-init infrastructure as dependency graphs.
 
 ### Toolbox
 
